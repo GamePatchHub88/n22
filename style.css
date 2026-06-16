@@ -1,0 +1,492 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+body,
+h1,
+h2,
+h3,
+h4,
+p,
+figure,
+blockquote,
+dl,
+dd {
+  margin: 0;
+  padding: 0;
+}
+
+ul[class],
+ol[class] {
+  list-style: none;
+}
+ul,
+ol {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+  color: #000000;
+}
+body {
+  min-height: 100vh;
+  text-rendering: optimizeSpeed;
+  line-height: 1.5;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    sans-serif;
+  color: white;
+  background-color: #0b0f19;
+  background-image:
+    radial-gradient(at 0% 0%, rgba(0, 210, 255, 0.07) 0px, transparent 50%),
+    radial-gradient(at 100% 100%, rgba(0, 183, 255, 0.05) 0px, transparent 50%);
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+  justify-items: center;
+  gap: 10rem;
+}
+a:not([class]) {
+  text-decoration-skip-ink: auto;
+}
+img,
+picture,
+video,
+canvas,
+svg {
+  max-width: 100%;
+  display: block;
+}
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+@media (prefers-reduced-motion: reduce) {
+  html:focus-within {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+header {
+  justify-self: stretch;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  position: sticky;
+  top: 1rem;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  margin-top: 2rem;
+  max-width: 1200px;
+  width: 100%;
+  height: 70px;
+  border-radius: 2rem;
+  justify-self: stretch;
+  background-color: #00b7ff23;
+  background-clip: blur(9rem);
+  border: 2px solid #00b7ff;
+  box-shadow: 0 0 15px #00b7ff62;
+  color: #e0f7fa;
+}
+nav ul li a {
+  color: #ffffff;
+  transition: color 0.3s ease;
+  font-family: "Alexandria", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: italic;
+  transition: all 1s;
+  position: relative;
+}
+nav ul li a::after {
+  content: "";
+  background-color: #00b7ff;
+  width: 0;
+  height: 0.2rem;
+  position: absolute;
+  bottom: 0;
+  transform: translate(4rem, 1rem);
+  transition: width 0.5s;
+}
+nav ul li a:hover::after {
+  width: 120%;
+}
+
+nav ul li a:hover {
+  color: #00d0ff;
+}
+ul {
+  display: flex;
+  gap: 2rem;
+}
+.logo {
+  font-family: "Black Ops One", system-ui;
+  font-weight: 900;
+  font-style: normal;
+  font-size: 3rem;
+  color: #00b7ff;
+}
+.hero h1 {
+  text-align: center;
+  font-family: "Alexandria", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: italic;
+  font-size: 3rem;
+  color: #00b7ff;
+}
+.hero p {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+  text-align: center;
+  font-weight: 600;
+  font-size: 2rem;
+}
+.hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+}
+.btn {
+  background-color: #0000000e;
+  border: #00b7ff 2px solid;
+  box-shadow: 0 0 20px #00b7ff;
+  padding: 1rem 2rem;
+  border-radius: 2rem;
+  width: 10rem;
+  text-align: center;
+  font-weight: 900;
+  font-size: 1.5rem;
+  color: white;
+  transition: all 0.5s ease-in-out;
+}
+.btn:hover {
+  background-color: #00b7ff;
+  scale: 1.1;
+}
+.s2 {
+  display: flex;
+  justify-content: center;
+}
+.container3 {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  justify-content: center;
+}
+.title {
+  font-size: 2rem;
+  font-weight: 900;
+  font-family: "Alexandria", sans-serif;
+  font-optical-sizing: auto;
+  font-style: italic;
+  text-align: center;
+}
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2rem;
+}
+.card {
+  background-color: #00b7ff0f;
+  border: #00b7ff 2px solid;
+  box-shadow: 0 0 20px #00b7ff59;
+  border-radius: 3rem;
+  padding: 3rem;
+  transition: 0.5s;
+}
+.card:hover {
+  scale: 1.1;
+}
+.card h3 {
+  font-family: "Alexandria", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: italic;
+  font-size: 1.6rem;
+  color: #00b7ff;
+  text-align: center;
+}
+.card p {
+  font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+  font-size: 1rem;
+  text-align: center;
+  font-weight: 800;
+  margin-top: 0.5rem;
+}
+
+.s3 {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  text-align: center;
+}
+.stats-grid {
+  display: flex;
+  gap: 4rem;
+  align-items: center;
+  justify-content: center;
+}
+.stat {
+  background-color: #00000000;
+  border: #00b7ff 2px solid;
+  box-shadow: 0 0 20px #00b7ff24;
+  border-radius: 2rem;
+  padding: 2rem;
+  transition: 0.5s;
+  width: 250px;
+}
+.stat:hover {
+  scale: 1.1;
+}
+.stat h3 {
+  font-size: 2rem;
+  color: #00b7ff;
+}
+.stat p {
+  font-size: 2rem;
+  font-family: "Alexandria", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: italic;
+}
+.portfolio {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.grid2 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  align-content: start;
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+}
+.grid2 img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 2rem;
+  border: #00b7ff 2px solid;
+  transition: 0.5s;
+}
+.grid2 img:hover {
+  scale: 1.02;
+}
+input {
+  display: none;
+}
+.title {
+  margin-bottom: 4rem;
+}
+.team .container .grid .card {
+  width: 90%;
+}
+.team .container .grid .card img {
+  border-radius: 2rem;
+}
+.team .container .grid .card p {
+  font-size: 2rem;
+}
+.testimonial {
+  font-size: 1.6rem;
+  font-family: "Alexandria", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: italic;
+}
+.contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  width: 100%;
+  max-width: 600px; 
+  margin: 0 auto;
+  padding: 2rem;
+}
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 100%;
+}
+.contact input,
+.contact textarea {
+  width: 100%;
+  padding: 1.2rem;
+  background-color: #00b7ff0f; 
+  border: 2px solid #00b7ff33; 
+  border-radius: 1.5rem; 
+  color: #ffffff;
+  font-family: "Alexandria", sans-serif;
+  font-size: 1rem;
+  outline: none;
+  direction: rtl; 
+  transition: all 0.3s ease-in-out;
+}
+.contact input:focus,
+.contact textarea:focus {
+  border-color: #00b7ff;
+  box-shadow: 0 0 15px #00b7ff44; 
+  background-color: #00b7ff1a; 
+}
+.contact input::placeholder,
+.contact textarea::placeholder {
+  color: #ffffff77;
+  font-weight: 400;
+}
+.contact textarea {
+  resize: vertical;
+  min-height: 150px;
+}
+
+/* زر الإرسال */
+.contact button {
+  background-color: #0000000e;
+  border: #00b7ff 2px solid;
+  box-shadow: 0 0 20px #00b7ff55;
+  padding: 1rem 2rem;
+  border-radius: 2rem;
+  width: 100%; 
+  text-align: center;
+  font-family: "Alexandria", sans-serif;
+  font-weight: 900;
+  font-size: 1.3rem;
+  color: white;
+  cursor: pointer;
+  transition: all 0.4s ease-in-out;
+}
+
+.contact button:hover {
+  background-color: #00b7ff;
+  box-shadow: 0 0 25px #00b7ff;
+  color: #0b0f19;
+  transform: translateY(-3px);
+}
+
+.contact button:active {
+  transform: translateY(1px);
+}
+footer {
+  width: 100%;
+  padding: 2rem 0;
+  margin-top: 5rem;
+  border-top: 1px solid rgba(0, 183, 255, 0.1);
+  text-align: center;
+}
+
+footer p {
+  font-family: "Alexandria", sans-serif;
+  font-weight: 400;
+  font-size: 1rem;
+  color: #ffffff77; 
+  letter-spacing: 0.5px;
+}
+@media (max-width: 501px) {
+  body {
+    gap: 2rem;
+  }
+  nav {
+    width: 90%;
+  }
+  ul {
+    display: none;
+  }
+  ul {
+    display: flex;
+    flex-wrap: wrap;
+    position: absolute;
+    background-color: #000000e2;
+    border: #00b7ff 2px solid;
+    width: 90%;
+    border-radius: 2rem;
+    padding: 1rem 2rem;
+    transform: translateY(-13rem);
+    transition: 0.5s;
+  }
+  .hero {
+    width: 90%;
+    margin: 0 auto;
+  }
+  .grid {
+    grid-template-columns: repeat(1, 1fr);
+  }
+  .stats-grid {
+    flex-direction: column;
+  }
+  .grid2 {
+    display: flex;
+    flex-direction: column;
+    width: 90%;
+  }
+  .logo {
+    font-size: 1.5rem;
+  }
+  .tt {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+  }
+  input {
+    display: none;
+  }
+  .rr {
+    background-color: #ffffff;
+    width: 3rem;
+    height: 0.3rem;
+  }
+  nav:has(input:checked) ul {
+    transform: translateY(8rem);
+  }
+  .r1,
+  .r2,
+  .r3 {
+    transition:
+      transform 0.4s ease,
+      opacity 0.3s ease;
+  }
+  nav:has(input:checked) .r1 {
+    transform: translateY(9px) rotate(45deg);
+  }
+  nav:has(input:checked) .r2 {
+    opacity: 0;
+  }
+  nav:has(input:checked) .r3 {
+    transform: translateY(-9px) rotate(-45deg);
+  }
+  .team {
+    margin: 0 auto;
+  }
+  .card {
+    margin: 0 auto;
+  }
+  .card{
+    width: 95%;
+  }
+}
